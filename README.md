@@ -52,11 +52,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ## CIRCUIT DIAGRAMS SIMULATION USING PROTEUS
 
-### A. KVL Circuit Simulation
+### A. KVL Circuit and Simulation
+<img width="1280" height="560" alt="kvl" src="https://github.com/user-attachments/assets/07d6bc10-a26b-4584-b5f7-022ae405f562" />
+
 
 <img width="832" height="561" alt="KVL CIRCUIT EXP 1" src="https://github.com/user-attachments/assets/ec14e814-bad9-458e-848d-f1f91cee8745" />
 
-### B. KCL Circuit Simulation
+### B. KCL Circuit and Simulation
+<img width="1280" height="577" alt="kcl" src="https://github.com/user-attachments/assets/c0f81a28-66b3-4206-b762-64423817b42c" />
+
 
 <img width="871" height="472" alt="KCL CIRCUIT EXP 1" src="https://github.com/user-attachments/assets/b26aa477-b4a0-472a-9996-2f601b28ee23" />
 
